@@ -1,0 +1,21 @@
+file,display,group,occasion,record_year,core
+Balewa_1960.txt,Balewa,Civilian,Independence • Prime Minister,1960,no
+Azikiwe_1963.txt,Azikiwe,Civilian,Governor-General • incomplete,1960,no
+Ironsi_1966.txt,Ironsi,Military,Accession,1966,yes
+Gowon_1966.txt,Gowon,Military,Creation of twelve states,1967,no
+Murtala_1975.txt,Murtala,Military,Accession,1975,yes
+Obasanjo_1976.txt,Obasanjo,Military,Tribunal announcement,1976,no
+Shagari_1979.txt,Shagari,Civilian,Inauguration • evening broadcast,1979,yes
+Buhari_1983.txt,Buhari,Military,Accession • January 1984,1984,yes
+Babangida_1985.txt,Babangida,Military,Accession,1985,yes
+Shonekan_1993.txt,Shonekan,Civilian,Resignation • interim government,1993,no
+Abacha_1993.txt,Abacha,Military,Accession,1993,yes
+Abdulsalam_1998.txt,Abdulsalami,Military,Transition agenda,1998,no
+Obasanjo_1999.txt,Obasanjo,Civilian,Inauguration,1999,yes
+Obasanjo_2003.txt,Obasanjo,Civilian,Second civilian inauguration,2003,yes
+Yaradua_2007.txt,Yar’Adua,Civilian,Inauguration,2007,yes
+Jonathan_2010.txt,Jonathan,Civilian,Accession,2010,yes
+Jonathan_2011.txt,Jonathan,Civilian,Inauguration,2011,yes
+Buhari_2015.txt,Buhari,Civilian,Inauguration,2015,yes
+Buhari_2019.txt,Buhari,Civilian,Democracy Day • 12 June,2019,no
+Tinubu_2023.txt,Tinubu,Civilian,Inauguration,2023,yes

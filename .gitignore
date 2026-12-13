@@ -1,0 +1,13 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env*
+__pycache__/
+*.rds
+*.zip
+models/
+inputs/speeches/
+inputs/SpeechesNG.csv
+inputs/*.R

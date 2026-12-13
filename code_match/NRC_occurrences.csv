@@ -1,0 +1,21 @@
+"id","group","anger","anticipation","disgust","fear","joy","sadness","surprise","trust","negative","positive"
+"Balewa 1960","Civilian",8,42,9,13,52,11,22,72,23,109
+"Azikiwe 1963","Civilian",62,107,34,121,100,58,44,348,170,415
+"Ironsi 1966","Military",12,24,4,50,8,7,7,45,44,58
+"Gowon 1966","Military",42,42,27,96,36,42,26,87,109,123
+"Murtala 1975","Military",18,30,14,39,16,16,10,83,52,114
+"Obasanjo 1976","Military",22,26,15,34,7,18,13,50,46,64
+"Shagari 1979","Civilian",16,66,7,47,68,16,16,137,67,218
+"Buhari 1983","Military",29,42,20,65,30,19,11,99,89,111
+"Babangida 1985","Military",32,48,24,66,25,37,17,95,102,136
+"Shonekan 1993","Civilian",2,18,2,11,9,6,3,24,21,33
+"Abacha 1993","Military",10,26,0,19,11,9,6,41,28,69
+"Abdulsalam 1998","Military",29,106,18,77,72,42,26,232,123,355
+"Obasanjo 1999","Civilian",50,109,46,112,86,52,36,188,134,282
+"Obasanjo 2003","Civilian",48,165,28,74,137,34,48,270,103,370
+"Yaradua 2007","Civilian",14,45,13,31,38,13,18,91,42,151
+"Jonathan 2010","Civilian",3,24,2,13,23,12,5,47,15,65
+"Jonathan 2011","Civilian",28,88,9,44,82,23,23,154,55,242
+"Buhari 2015","Civilian",34,53,15,58,32,23,14,85,77,131
+"Buhari 2019","Civilian",47,88,21,81,64,36,21,145,96,250
+"Tinubu 2023","Civilian",23,63,14,43,67,14,18,143,53,187

@@ -1,0 +1,21 @@
+"file","display","group","occasion","record_year","core","year","speaker","id","characters","words","start","end","elapsed_days"
+"Balewa_1960.txt","Balewa","Civilian","Independence • Prime Minister",1960,"no",1960,"Balewa","Balewa 1960",6863,1159,"1960-10-01","1966-01-15",1932
+"Azikiwe_1963.txt","Azikiwe","Civilian","Governor-General • incomplete",1960,"no",1963,"Azikiwe","Azikiwe 1963",28267,4725,"1963-10-01","1966-01-16",838
+"Ironsi_1966.txt","Ironsi","Military","Accession",1966,"yes",1966,"Ironsi","Ironsi 1966",4915,772,"1966-01-16","1966-07-29",194
+"Gowon_1966.txt","Gowon","Military","Creation of twelve states",1967,"no",1966,"Gowon","Gowon 1966",13353,2121,"1966-08-01","1975-07-29",3284
+"Murtala_1975.txt","Murtala","Military","Accession",1975,"yes",1975,"Murtala","Murtala 1975",7063,1139,"1975-07-29","1976-02-13",199
+"Obasanjo_1976.txt","Obasanjo","Military","Tribunal announcement",1976,"no",1976,"Obasanjo","Obasanjo 1976",5194,879,"1976-02-13","1979-10-01",1326
+"Shagari_1979.txt","Shagari","Civilian","Inauguration • evening broadcast",1979,"yes",1979,"Shagari","Shagari 1979",12888,2105,"1979-10-01","1983-12-31",1552
+"Buhari_1983.txt","Buhari","Military","Accession • January 1984",1984,"yes",1983,"Buhari","Buhari 1983",8501,1332,"1983-12-31","1985-08-27",605
+"Babangida_1985.txt","Babangida","Military","Accession",1985,"yes",1985,"Babangida","Babangida 1985",11823,1883,"1985-08-27","1993-08-26",2921
+"Shonekan_1993.txt","Shonekan","Civilian","Resignation • interim government",1993,"no",1993,"Shonekan","Shonekan 1993",3909,669,"1993-08-26","1993-11-17",83
+"Abacha_1993.txt","Abacha","Military","Accession",1993,"yes",1993,"Abacha","Abacha 1993",5620,895,"1993-11-17","1998-06-08",1664
+"Abdulsalam_1998.txt","Abdulsalami","Military","Transition agenda",1998,"no",1998,"Abdulsalam","Abdulsalam 1998",24396,3768,"1998-06-09","1999-05-29",354
+"Obasanjo_1999.txt","Obasanjo","Civilian","Inauguration",1999,"yes",1999,"Obasanjo","Obasanjo 1999",17466,2840,"1999-05-29","2003-05-29",1461
+"Obasanjo_2003.txt","Obasanjo","Civilian","Second civilian inauguration",2003,"yes",2003,"Obasanjo","Obasanjo 2003",25087,4159,"2003-05-29","2007-05-29",1461
+"Yaradua_2007.txt","Yar’Adua","Civilian","Inauguration",2007,"yes",2007,"Yaradua","Yaradua 2007",8325,1394,"2007-05-29","2010-05-05",1072
+"Jonathan_2010.txt","Jonathan","Civilian","Accession",2010,"yes",2010,"Jonathan","Jonathan 2010",3029,512,"2010-05-06","2011-05-29",388
+"Jonathan_2011.txt","Jonathan","Civilian","Inauguration",2011,"yes",2011,"Jonathan","Jonathan 2011",13202,2213,"2011-05-29","2015-05-29",1461
+"Buhari_2015.txt","Buhari","Civilian","Inauguration",2015,"yes",2015,"Buhari","Buhari 2015",11617,1916,"2015-05-29","2019-05-29",1461
+"Buhari_2019.txt","Buhari","Civilian","Democracy Day • 12 June",2019,"no",2019,"Buhari","Buhari 2019",19014,3021,"2019-05-29","2023-05-29",1461
+"Tinubu_2023.txt","Tinubu","Civilian","Inauguration",2023,"yes",2023,"Tinubu","Tinubu 2023",11882,1976,"2023-05-29","",

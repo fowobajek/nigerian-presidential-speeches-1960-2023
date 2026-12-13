@@ -1,0 +1,21 @@
+"file","display","group","occasion","record_year","core","year","speaker","id","characters","words"
+"Balewa_1960.txt","Balewa","Civilian","Independence • Prime Minister",1960,"no",1960,"Balewa","Balewa 1960",6863,1159
+"Azikiwe_1963.txt","Azikiwe","Civilian","Governor-General • incomplete",1960,"no",1963,"Azikiwe","Azikiwe 1963",28267,4725
+"Ironsi_1966.txt","Ironsi","Military","Accession",1966,"yes",1966,"Ironsi","Ironsi 1966",4915,772
+"Gowon_1966.txt","Gowon","Military","Creation of twelve states",1967,"no",1966,"Gowon","Gowon 1966",13353,2121
+"Murtala_1975.txt","Murtala","Military","Accession",1975,"yes",1975,"Murtala","Murtala 1975",7063,1139
+"Obasanjo_1976.txt","Obasanjo","Military","Tribunal announcement",1976,"no",1976,"Obasanjo","Obasanjo 1976",5194,879
+"Shagari_1979.txt","Shagari","Civilian","Inauguration • evening broadcast",1979,"yes",1979,"Shagari","Shagari 1979",12888,2105
+"Buhari_1983.txt","Buhari","Military","Accession • January 1984",1984,"yes",1983,"Buhari","Buhari 1983",8501,1332
+"Babangida_1985.txt","Babangida","Military","Accession",1985,"yes",1985,"Babangida","Babangida 1985",11823,1883
+"Shonekan_1993.txt","Shonekan","Civilian","Resignation • interim government",1993,"no",1993,"Shonekan","Shonekan 1993",3909,669
+"Abacha_1993.txt","Abacha","Military","Accession",1993,"yes",1993,"Abacha","Abacha 1993",5620,895
+"Abdulsalam_1998.txt","Abdulsalami","Military","Transition agenda",1998,"no",1998,"Abdulsalam","Abdulsalam 1998",24396,3768
+"Obasanjo_1999.txt","Obasanjo","Civilian","Inauguration",1999,"yes",1999,"Obasanjo","Obasanjo 1999",17466,2840
+"Obasanjo_2003.txt","Obasanjo","Civilian","Second civilian inauguration",2003,"yes",2003,"Obasanjo","Obasanjo 2003",25087,4159
+"Yaradua_2007.txt","Yar’Adua","Civilian","Inauguration",2007,"yes",2007,"Yaradua","Yaradua 2007",8325,1394
+"Jonathan_2010.txt","Jonathan","Civilian","Accession",2010,"yes",2010,"Jonathan","Jonathan 2010",3029,512
+"Jonathan_2011.txt","Jonathan","Civilian","Inauguration",2011,"yes",2011,"Jonathan","Jonathan 2011",13202,2213
+"Buhari_2015.txt","Buhari","Civilian","Inauguration",2015,"yes",2015,"Buhari","Buhari 2015",11617,1916
+"Buhari_2019.txt","Buhari","Civilian","Democracy Day • 12 June",2019,"no",2019,"Buhari","Buhari 2019",19014,3021
+"Tinubu_2023.txt","Tinubu","Civilian","Inauguration",2023,"yes",2023,"Tinubu","Tinubu 2023",11882,1976
