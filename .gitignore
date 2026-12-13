@@ -11,3 +11,9 @@ models/
 inputs/speeches/
 inputs/SpeechesNG.csv
 inputs/*.R
+*.onnx
+tokenizer.json
+sentences.csv
+dictionary.csv
+reviewer_*.csv
+.venv/

@@ -1,0 +1,21 @@
+id,segments,wordpieces,split_segments,short_segments
+Balewa 1960,45,1353,0,1
+Azikiwe 1963,153,5691,0,2
+Ironsi 1966,22,854,0,0
+Gowon 1966,94,2477,0,1
+Murtala 1975,81,1521,0,15
+Obasanjo 1976,49,1078,0,1
+Shagari 1979,108,2428,0,0
+Buhari 1983,55,1574,0,1
+Babangida 1985,95,2219,0,1
+Shonekan 1993,29,761,0,0
+Abacha 1993,48,1063,0,0
+Abdulsalam 1998,178,4443,0,0
+Obasanjo 1999,126,3333,0,0
+Obasanjo 2003,156,4851,0,2
+Yaradua 2007,83,1655,0,7
+Jonathan 2010,22,618,0,1
+Jonathan 2011,128,2627,0,6
+Buhari 2015,98,2295,0,4
+Buhari 2019,153,3634,0,7
+Tinubu 2023,123,2320,0,1

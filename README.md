@@ -1,5 +1,10 @@
 # Nigerian presidential and heads-of-state speeches, 1960–2023
 
+**Extended results** — [Reassessing Nigerian Presidential and Heads-of-State Speeches, 1960–2023](extension/README.md)
+
+The extension tests the original topic comparison under 1,000 relabellings, compares 190 pairs using sentence embeddings and weighted words, and examines period, speaker, negation and topic stability. It includes a [dated source register](extension/sources.csv) and [reproduction instructions](extension/README.md#reproduction). Independent human validation remains open. The PDF report and figure book below cover the earlier replication.
+
+
 [Read the 16-page report](Nigeria_speeches_report.pdf) · [Browse all 18 figures](Nigeria_speeches_figures.pdf) · [Download the speech-level data](updated/analysis_dataset.csv) · [Methods and sources](METHODS.md)
 
 How did the language of Nigerian civilian and military leaders differ across 20 selected national addresses? This project revisits [Fowobaje et al. (2022)](https://doi.org/10.1007/s43545-022-00570-x) and extends the analysis through Bola Ahmed Tinubu’s inauguration on 29 May 2023. It covers **15 speakers and 39,478 words**. The report presents the updated findings alongside a separate replication of the published study.
